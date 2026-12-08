@@ -1,26 +1,38 @@
-<!-- 1. ЗАГОЛОВОК (как у Flowseal) -->
+<!-- 1. СВЕТЛЫЙ ЗАГОЛОВОК -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=falls1r&fontSize=70&fontColor=ffffff" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=auto&height=150&section=header&text=falls1r&fontSize=60&fontColor=000000&animation=fadeIn" alt="banner" />
 </p>
 
-<h1 align="center">🐉 falls1r / experienced coder</h1>
+<!-- 2. ЗАГОЛОВОК И СТАТУС -->
+<h2 align="center">💻 falls1r / Developer</h2>
 
-<!-- 2. ИКОНКИ ТЕХНОЛОГИЙ (вместо списка языков) -->
+<!-- 3. ВСЕ ЯЗЫКИ И ТЕХНОЛОГИИ -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,py,js,ts,git,github,linux,bash" alt="tech" />
+  <b>Languages & Tools:</b><br>
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,c,cs,java,js,ts,html,css,lua,php,ruby,go,swift,kotlin,dotnet&theme=light" alt="languages" />
 </p>
 
-<!-- 3. СТАТИСТИКА (на русском, как в примере) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=falls1r&show_icons=true&theme=radical&hide_border=true&locale=ru&count_private=true" height="180" alt="stats" />
+  <b>Engines & Systems:</b><br>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,windows,linux,apple,android&theme=light" alt="engines" />
 </p>
 
-<!-- 4. ЗМЕЙКА (картинка внизу, как на скрине) -->
+<p align="center">
+  <b>Database & Tools:</b><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,kubernetes,git,github,gitlab,nginx,cloudflare&theme=light" alt="tools" />
+</p>
+
+<!-- 4. СТАТИСТИКА (Светлая тема, на русском) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=falls1r&show_icons=true&theme=default&hide_border=true&locale=ru&count_private=true" height="180" alt="stats" />
+</p>
+
+<!-- 5. ЗМЕЙКА -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/falls1r/falls1r/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 </p>
 
-<!-- 5. НИЖНЯЯ ПЛАШКА АКТИВНОСТИ (просто полоса, чтобы закрыть блок) -->
+<!-- 6. НИЖНЯЯ ЛИНИЯ (Светлая) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=15&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=auto&height=10&section=footer" alt="footer" />
 </p>
