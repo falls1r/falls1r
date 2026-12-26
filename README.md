@@ -1,6 +1,6 @@
 <!-- 1. СВЕТЛЫЙ ЗАГОЛОВОК -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=auto&height=150&section=header&text=falls1r&fontSize=60&fontColor=000000&animation=fadeIn" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=ffffff&height=150&section=header&text=falls1r&fontSize=60&fontColor=000000&animation=fadeIn" alt="banner" />
 </p>
 
 <h2 align="center">💻 falls1r / Developer</h2>
@@ -14,16 +14,32 @@
 
 <!-- 3. ВСЕ ИКОНКИ -->
 <p align="center">
-  <b>Languages & Tools:</b><br>
-  <img src="https://skillicons.dev/icons?i=rust,py,cpp,c,cs,java,js,ts,html,css,lua,php,ruby,go,swift,kotlin,dotnet&theme=light" alt="languages" />
+  <b>Languages:</b><br>
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,c,cs,java,js,ts,html,css,lua,php,ruby,go,swift,kotlin,dart,scala,haskell,elixir,erlang,clojure,zig,nim,perl,r,julia,matlab,fortran,cobol&theme=light" alt="languages" />
 </p>
 <p align="center">
-  <b>Engines & Systems:</b><br>
-  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,windows,linux,apple,android&theme=light" alt="engines" />
+  <b>Frameworks & Runtimes:</b><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,deno,bun,react,vue,nuxt,nextjs,svelte,angular,astro,vite,webpack,tailwind,bootstrap,sass,flutter,dotnet,spring,rails,django,flask,fastapi,laravel&theme=light" alt="frameworks" />
 </p>
 <p align="center">
-  <b>Database & Tools:</b><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,kubernetes,git,github,gitlab,nginx,cloudflare&theme=light" alt="tools" />
+  <b>Engines & Game Dev:</b><br>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender,threejs,bevy&theme=light" alt="engines" />
+</p>
+<p align="center">
+  <b>Operating Systems:</b><br>
+  <img src="https://skillicons.dev/icons?i=windows,linux,apple,android,ubuntu,debian,arch,redhat,bsd&theme=light" alt="os" />
+</p>
+<p align="center">
+  <b>Databases & Tools:</b><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,prisma,docker,kubernetes,git,github,gitlab,bitbucket,nginx,cloudflare,aws,gcp,azure,vercel,netlify,heroku,firebase,supabase&theme=light" alt="tools" />
+</p>
+<p align="center">
+  <b>Editors & IDEs:</b><br>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,webstorm,pycharm,clion,rider,androidstudio,vim,neovim,emacs,sublime&theme=light" alt="ides" />
+</p>
+<p align="center">
+  <b>Other:</b><br>
+  <img src="https://skillicons.dev/icons?i=bash,powershell,regex,latex,markdown,graphql,nginx,rabbitmq,kafka,elasticsearch&theme=light" alt="other" />
 </p>
 
 <!-- 4. РАЗДЕЛИТЕЛЬ -->
@@ -41,5 +57,5 @@
 
 <!-- 7. НИЖНЯЯ ПЛАШКА -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=auto&height=10&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=10&section=footer" alt="footer" />
 </p>
